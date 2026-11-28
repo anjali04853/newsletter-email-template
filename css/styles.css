@@ -1,0 +1,32 @@
+/*
+  Source stylesheet for newsletter.html (reference / maintenance copy).
+  The shipped email uses inline styles; this file documents the design tokens
+  and the responsive rules mirrored in the <style> block of the HTML.
+*/
+:root {
+  --navy: #1f3a5f;
+  --accent: #e8743b;
+  --text: #4a5568;
+  --muted: #718096;
+  --bg: #f2f4f7;
+  --card: #ffffff;
+  --max-width: 600px;
+  --gutter: 32px;
+  --gutter-mobile: 20px;
+}
+
+body { margin: 0; padding: 0; background: var(--bg); font-family: Arial, Helvetica, sans-serif; }
+.container { width: 100%; max-width: var(--max-width); background: var(--card); }
+.px { padding-left: var(--gutter); padding-right: var(--gutter); }
+.hero-title { font-size: 32px; line-height: 38px; color: var(--navy); }
+.stack { display: inline-block; width: 49%; max-width: 262px; vertical-align: top; }
+
+@media screen and (max-width: 620px) {
+  .container { width: 100% !important; }
+  .stack { display: block !important; width: 100% !important; max-width: 100% !important; }
+  .stack-pad { padding: 0 0 20px 0 !important; }
+  .px { padding-left: var(--gutter-mobile) !important; padding-right: var(--gutter-mobile) !important; }
+  .fluid-img { width: 100% !important; height: auto !important; }
+  .hero-title { font-size: 26px !important; line-height: 32px !important; }
+  .btn-full { display: block !important; width: 100% !important; }
+}
